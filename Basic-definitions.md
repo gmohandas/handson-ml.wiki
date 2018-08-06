@@ -2,7 +2,7 @@
 
 **Data Mining**  Applying machine learning to dig into large amounts of data so as to help discover patterns that were not immediately apparent. 
 
-**Anomaly Detection** Instances that depart significantly from normal.
+**Anomaly Detection** Detection of instances that depart significantly from normal.
 
 **Association Rule Learning** Discovering interesting relations between data that were not immediately apparent by examining vast quantities of data.
 
