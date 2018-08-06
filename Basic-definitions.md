@@ -27,3 +27,15 @@
 **Feature Selection** Selecting the most useful features to train on from the existing set of available features.
 
 **Feature Extraction** Combining existing features into a more useful one thereby enabling accomplishes dimensionality reduction.  
+
+**Regularization** Constraining a model to make it simpler and thereby reduce the risk of overfitting.
+
+**Hyperparameter** A parameter of the learning algorithm (not the model) that determines the amount of regularization to apply during learning.
+
+**Model-based Training** A training algorithm that tunes parameters to fit training data to a model and uses a cost function to *generalize* to new instances.
+
+**Instance-based Training** A training algorithm that learns the training data _by heart_ and uses a similarity measure to *generalize* to new instances.
+
+**Generalization Error** The error rate on new instances of data taken from the test set. 
+
+**Cross-Validation** Splitting the training set into complementary subsets (train + validation) and training the model against a different combination of these subsets and validating against the remaining parts.
