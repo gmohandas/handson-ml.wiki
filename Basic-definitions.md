@@ -10,6 +10,8 @@
 
 **Online Learning** The system is trained incrementally by feeding it date instances sequentially, either individually or in mini-batches. _Learning on the fly_.
 
+**Out-of-core Learning** Online learning algorithms that train on huge datasets (that do not all fit into main memory) piecemeal. 
+
 **Learning Rate** A measure of how fast the learning system adapts to changing data.
 
 **Measure of Similarity** A quantitative estimate of how similar or dissimilar two data instances are.
