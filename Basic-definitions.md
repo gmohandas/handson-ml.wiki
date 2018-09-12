@@ -22,7 +22,7 @@
 
 **Sampling Bias** A data sampling method that is flawed or unsuitable to the problem at hand.
 
-**Non-response Bias** 
+**Non-response Bias** A special type of sampling bias introduced when part of the source doesn't contribute to data. 
 
 **Feature Engineering** Determining good features with which to train the system. It involves *feature selection* and *feature extraction*.
 
