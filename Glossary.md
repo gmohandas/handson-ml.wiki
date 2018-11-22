@@ -1,5 +1,3 @@
-# Definitions
-
 **Data Mining**  Applying machine learning to dig into large amounts of data so as to help discover patterns that were not immediately apparent. 
 
 **Anomaly Detection** Detection of instances that depart significantly from normal.
